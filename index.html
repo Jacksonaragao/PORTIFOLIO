@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EletronIQ - Loja Virtual</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container-header">
+        <img src="baner.png.png" alt="EletronIQ">
+        <div class="logo">
+           
+            <nav>
+                <ul class="menu">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#produtos">Produtos</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+            <form class="search-bar" action="#" method="get">
+                <input type="text" name="busca" placeholder="Buscar produtos..." required>
+                <button type="submit">Buscar</button>
+            </form>
+        </div>
+    </header>
+    
+    
+        </header>
+
+
+    <main>
+        <section class="promocao">
+            <video controls width="560" height="315">
+                <source src="promoçao.mp4" type="video/mp4">
+                Seu navegador não suporta vídeos.
+            </video>
+
+            <article>
+                <h2>Promoção Especial</h2>
+                <p>Toda a loja com <strong>30% de desconto</strong> – Aproveite!</p>
+                <p>É o momento ideal para renovar seus produtos preferidos. 
+                Todos os itens estão com preço reduzido por tempo limitado.</p>
+            </article>
+            <img src="30off.png" alt="Desconto 30%" width="150" height="200">
+        </section>
+
+        <section id="produtos">
+            <h2>Informática</h2>
+            <div class="galeria">
+                <img src="notebooksloja.jpg" alt="Notebook">
+                <img src="chatnotebook.png" alt="Notebook">
+            </div>
+        </section>
+
+        <section id="produtos">
+            <h2>Video Games</h2>
+            <article>
+                <img src="video1.jpg" alt="PlayStation 5">
+                <p>PlayStation 5 (856GB) — <strong>R$3.499,90</strong> ou 10x de R$349,90</p>
+            </article>
+            <article>
+                <img src="xbox2.jpg" alt="Xbox Series S">
+                <p>Xbox Series S — <strong>R$3.299,90</strong> ou 10x de R$329,90</p>
+            </article>
+        </section>
+
+        <section id="produtos">
+            <h2>Celulares</h2>
+            <article>
+                <img src="celular1.jpg" alt="iPhone 17 Pro Max">
+                <p>iPhone 17 Pro Max 512GB — <strong>R$8.990,90</strong> ou 10x de R$890,90</p>
+            </article>
+            <article>
+                <img src="celular4.jpg" alt="Samsung S25 Ultra">
+                <p>Samsung S25 Ultra 512GB — <strong>R$8.799,90</strong> ou 10x de R$879,90</p>
+            </article>
+        </section>
+
+        <section id="produtos">
+            <h2>Impressoras </h2>
+            <article>
+                <img src="impressora1.webp" alt="Epson 1">
+                <p>Epson Básica — <strong>R$899,90</strong> ou 10x de R$89,90</p>
+            </article>
+            <article>
+                <img src="impressora2.webp" alt="Epson Ultra">
+                <p>Epson Ultra — <strong>R$1.199,90</strong> ou 10x de R$119,90</p>
+            </article>
+        </section>
+
+        <section id="sobre">
+            <h2>Sobre a TechStore</h2>
+            <article>
+                <p>A <strong>EletronIQ</strong> nasceu com o propósito de conectar pessoas à tecnologia.
+                Somos apaixonados por inovação e buscamos oferecer os melhores produtos eletrônicos do mercado,
+                sempre com qualidade, confiança e um atendimento diferenciado.</p>
+    
+                <p>Nossa missão é tornar o acesso à tecnologia mais fácil, rápido e seguro,
+                levando soluções modernas para todos os lares e empresas do Brasil.</p>
+    
+                <img src="loja cliente.webp" alt="Equipe EletronIQ trabalhando" class="sobre-img">
+            </article>
+        </section>
+
+        <section id="contato">
+            <h2>Formulário de Contato</h2>
+            <form>
+                <fieldset>
+                    <legend>Deixe seu contato</legend>
+
+                    <label for="nome">Nome Completo:</label>
+                    <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+
+                    <label for="nascimento">Data de Nascimento:</label>
+                    <input type="date" id="nascimento" name="nascimento" required>
+
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" placeholder="email@exemplo.com" required>
+
+                    <label for="telefone">Telefone:</label>
+                    <input type="tel" id="telefone" name="telefone" placeholder="(00) 99999-9999" required>
+
+                    <label for="uf">UF:</label>
+                    <input type="text" id="uf" name="uf" placeholder="DF" maxlength="2" required>
+
+                    <button type="submit">Enviar</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 EletronIQ Company — Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
